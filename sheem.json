@@ -1,0 +1,18 @@
+{
+  "id": "com.deeeeone.kuwo",
+  "name": "Kuwo",
+  "description": "Play songs from Kuwo Music, matched by Deezer track",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "entry": "worker.js",
+  "does": [
+    "stream"
+  ],
+  "hosts": [
+    "search.kuwo.cn",
+    "yy.kxwa.top",
+    "api.deezer.com"
+  ],
+  "settings": [],
+  "resources": []
+}
